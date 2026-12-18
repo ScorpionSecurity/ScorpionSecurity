@@ -93,6 +93,11 @@ Más proyectos de IoT, TinyML y visión artificial **próximamente** 🔜
 ## 📺 Últimos videos de mi canal
 
 <!-- BLOG-POST-LIST:START -->
+- [Desarrollé mi propio Punto de Venta para Restaurantes en Android | FondaPro POS](https://www.youtube.com/watch?v=keH2Jklk7Fo)
+- [🔥 ¡Convertí mi celular en un punto de venta para restaurantes!](https://www.youtube.com/shorts/vqyaDVBCIIc)
+- [Desarrollé un PUNTO DE VENTA para Android 📱 | Inventario, Ventas y Tickets](https://www.youtube.com/watch?v=yJCJZpt6qUw)
+- [🔥 ¿Tu celular puede convertirse en una caja registradora?](https://www.youtube.com/shorts/9pPJEQcf-qg)
+- [De Cero a Experto: Crea Interfaces Táctiles Profesionales con ESP32](https://www.youtube.com/shorts/m5sZSR7-v-c)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Ver todos los videos en YouTube](https://www.youtube.com/@AprendamosconScorpionSecurity)
