@@ -72,11 +72,11 @@ También: [Farmacia Java](https://github.com/ScorpionSecurity/proyectos/tree/mai
 ## Últimos videos
 
 <!-- BLOG-POST-LIST:START -->
+- [ESP32 con Pantalla 2.4 pulgadas | Gráficos y animaciones | L04](https://www.youtube.com/watch?v=EfZZOfyZPz8)
+- [ESP32 con Pantalla 2.4 pulgadas | Texto, fuentes y colores | L03](https://www.youtube.com/watch?v=ghGdm0YBfXo)
 - [ESP32 con Pantalla 2.4 pulgadas | Corrige orientación y color | L02](https://www.youtube.com/watch?v=hRjqYscM4No)
 - [ESP32 con Pantalla 2.4 pulgadas | Hola Mundo desde CERO | L01](https://www.youtube.com/watch?v=CMfjF9BrhSQ)
 - [ESP32 desde CERO 🔥 Tu primer programa con LED RGB | Lección 0](https://www.youtube.com/watch?v=c0hGCaJATpc)
-- [¡Domina ESP32 con Pantalla Táctil desde CERO! 🚀 Curso GRATIS de 18 Lecciones](https://www.youtube.com/watch?v=s95Pd4odZEc)
-- [¿Quieres aprender Arduino, ESP32 e IA? Este GitHub es para ti](https://www.youtube.com/watch?v=5bSRkBeKXRE)
 <!-- BLOG-POST-LIST:END -->
 
 [Ver todos los videos](https://www.youtube.com/@AprendamosconScorpionSecurity)
